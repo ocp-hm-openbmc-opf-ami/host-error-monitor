@@ -87,11 +87,11 @@ class SMIMonitor :
 #ifdef HOST_ERROR_CRASHDUMP_ON_SMI_TIMEOUT
                 startCrashdumpAndRecovery(conn, reset, "SMI Timeout");
 #else
-                if (reset)
-                {
-                    std::cout << "Recovering the system\n";
-                    startWarmReset(conn);
-                }
+            if (reset)
+            {
+                std::cout << "Recovering the system\n";
+                startWarmReset(conn);
+            }
 #endif
             },
             "xyz.openbmc_project.Settings",
